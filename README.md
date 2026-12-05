@@ -1,4 +1,4 @@
-# Hi, I'm Abu Thahir 👋
+ Abu Thahir 
 
 ### Aspiring Cybersecurity Professional | Web Penetration Testing | Security Research
 
@@ -46,9 +46,6 @@ I document my cybersecurity learning journey, including:
 - Web Application Security Notes
 - Penetration Testing Methodologies
 
-### 💡 Philosophy
-
-> Learn by doing. Break things in authorized labs. Understand how they work. Learn how to secure them.
 
 ### 🤝 Let's Connect
 
